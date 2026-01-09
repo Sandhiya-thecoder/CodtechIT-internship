@@ -1,0 +1,2 @@
+This is a sample text file for testing the encryption and decryption tool.
+It contains multiple lines to ensure the tool works with various file types.
